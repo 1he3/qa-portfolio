@@ -4,6 +4,12 @@ Hi! I'm Mark, an aspiring **Junior Manual QA Engineer** building practical skill
 
 This repository documents my learning through structured testing exercises and practical projects. The focus is on clear documentation, reproducible results, and realistic QA workflows.
 
+## Learning path
+
+My main theory and practice course is **[Software Testing from Scratch: Theory + Practice (Basic Level) by Artsiom Rusau](https://stepik.org/lesson/1114308/step/1?unit=1125736)**.
+
+The same course is also available on [Rusau Learn](https://learn.rusau.net/courses/171826/1037955?step=2). I use the course as the core curriculum and build additional independent exercises and portfolio artifacts alongside it.
+
 ## Skills I'm developing
 
 - Manual and exploratory testing
